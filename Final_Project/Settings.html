@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <header>
+    <h1>اعدادات الحساب</h1>
+   </header> 
+
+   <main>
+    <section>
+        <a href="MainPage.html">الصفحة الرئيسية</a>
+        <h3>تفضيلات المستخدم</h3>
+        <form >
+        <label for="favorite language">اختار اللغة المفضلة: </label><br>
+        <input list="language">
+        <datalist id="language">
+            <option value="Arabic">العربية</option>
+            <option value="English">الانجليزية</option>
+            <option value="French">الفرنسية</option>
+            <option value="Dutch"> الهولندية</option>
+            <option value="Spanch">الاسبانية</option>
+            <option value="Chinese"> الصينية</option>
+            <option value="Korean">الكورية</option>
+        </datalist>
+        <br>
+        <h5>تفعيل الاشعارات</h5>
+        <input type="checkbox" name="notif" value="mailbox" id="mailbox">
+        <label for="Notifications">بريد الكتروني </label>
+        <br>
+        <input type="checkbox" name="phone" value="phoneNumber" id="phoneNumber">
+        <label for="phone number"> رسائل نصية</label>
+        <br>
+        <label for="screen "> <h5>اختيار مظهر الشاشة</h5></label>
+        <input type="radio" value="light" id="light" name="screen">
+        <label for="light screen">فاتح</label>
+        <input type="radio" value=" dark" id="dark" name="screen">
+        <label for="dark">داكن</label>
+         </form>
+         <br>
+         <button type="submit">حفظ الاعدادات</button>
+    </section>
+   </main>
+   <br>
+ <footer><h6>جميع حقوق الاعدادات محفوظة 2026</h6></footer>
+</body>
+</html>
